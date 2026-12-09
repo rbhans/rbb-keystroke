@@ -1,0 +1,31 @@
+[package]
+name = "rbb-keystroke"
+version = "0.4.0"
+edition = "2024"
+
+[dependencies]
+# Rune (github.com/anomalyco/rune), pinned to the revision the rune.recipes apps build on.
+rune = { git = "https://github.com/anomalyco/rune", rev = "1f3a963069563315d5488fd8d3c26270d870f40c" }
+rune-kit = { git = "https://github.com/anomalyco/rune", rev = "1f3a963069563315d5488fd8d3c26270d870f40c" }
+# GPU effect layers (glow, pulse, sparkles, mesh gradients), drawn by src/gfx.rs.
+rune-fx = { git = "https://github.com/anomalyco/rune", rev = "1f3a963069563315d5488fd8d3c26270d870f40c" }
+wgpu = { version = "~30.0.1", default-features = false, features = ["std", "parking_lot", "wgsl", "metal"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+dirs = "7"
+
+[profile.dev.package."*"]
+debug = false
+opt-level = 3
+
+# Rune's patched crates at the same rev, as Rune's own workspace has them.
+[patch.crates-io]
+wgpu-hal = { git = "https://github.com/anomalyco/rune", rev = "1f3a963069563315d5488fd8d3c26270d870f40c" }
+naga = { git = "https://github.com/anomalyco/rune", rev = "1f3a963069563315d5488fd8d3c26270d870f40c" }
+winit = { git = "https://github.com/anomalyco/rune", rev = "1f3a963069563315d5488fd8d3c26270d870f40c" }
+sctk-adwaita = { git = "https://github.com/anomalyco/rune", rev = "1f3a963069563315d5488fd8d3c26270d870f40c" }
+parley_engine = { git = "https://github.com/anomalyco/rune", rev = "1f3a963069563315d5488fd8d3c26270d870f40c" }
+accesskit_windows = { git = "https://github.com/anomalyco/rune", rev = "1f3a963069563315d5488fd8d3c26270d870f40c" }
+accesskit_atspi_common = { git = "https://github.com/anomalyco/rune", rev = "1f3a963069563315d5488fd8d3c26270d870f40c" }
+accesskit_unix = { git = "https://github.com/anomalyco/rune", rev = "1f3a963069563315d5488fd8d3c26270d870f40c" }
+accesskit_macos = { git = "https://github.com/anomalyco/rune", rev = "1f3a963069563315d5488fd8d3c26270d870f40c" }

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- rbb-keystroke app icon. Brand colours from robboborben.xyz:
+       paper #181818, line #303030, green #315c45, green-bright #6d9b7f, ink #f0f0e9. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#222222"/>
+      <stop offset="1" stop-color="#141414"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a6b51"/>
+      <stop offset="1" stop-color="#2d553f"/>
+    </linearGradient>
+    <clipPath id="glyph"><rect x="300" y="318" width="300" height="300"/></clipPath>
+  </defs>
+  <!-- Body, on the macOS icon grid (824 pt square, 100 pt margin). -->
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+  <rect x="101.5" y="101.5" width="821" height="821" rx="183.5" fill="none" stroke="#303030" stroke-width="3"/>
+  <!-- Keycap: skirt, then top. -->
+  <rect x="232" y="236" width="560" height="560" rx="112" fill="#1f3a2b"/>
+  <rect x="232" y="196" width="560" height="550" rx="112" fill="url(#cap)"/>
+  <rect x="234" y="198" width="556" height="546" rx="110" fill="none" stroke="#6d9b7f" stroke-opacity="0.35" stroke-width="4"/>
+  <!-- K -->
+  <g fill="#f0f0e9">
+    <rect x="316" y="318" width="84" height="300" rx="10"/>
+    <g clip-path="url(#glyph)" stroke="#f0f0e9" stroke-width="84" stroke-linecap="butt">
+      <line x1="360" y1="510" x2="580" y2="270"/>
+      <line x1="440" y1="446" x2="612" y2="680"/>
+    </g>
+  </g>
+  <!-- Cursor -->
+  <rect x="628" y="572" width="88" height="46" rx="9" fill="#6d9b7f"/>
+</svg>
